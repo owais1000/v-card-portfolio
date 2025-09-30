@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Detail Page</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <link rel="shortcut icon" href="images/logo2.jpg">
+  <style>
+    .search {
+      max-width: 200px;
+    }
+
+    .logo img {
+      width: 50px;
+    }
+
+    .button {
+      padding-left: 30px;
+      padding-right: 30px;
+      text-align: center;
+    }
+
+    /* detail page css */
+    .color-btn {
+      width: 50px;
+      height: 40px;
+      border-radius: 20px;
+      border: 2px solid #ccc;
+      margin-right: 10px;
+      cursor: pointer;
+      padding: 10px;
+      background-color: #6297e7;
+      color: black;
+    }
+
+    .color-btn:hover {
+      border-color: #0d6efd;
+    }
+
+    .product-img {
+      width: 100%;
+      max-width: 400px;
+    }
+
+    .related-img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      transition: transform 0.3s;
+      border-radius: 10px;
+    }
+
+    .related-img:hover {
+      transform: scale(1.05);
+    }
+
+    .save-price {
+      color: red;
+      font-weight: bold;
+    }
+
+    /* Shadow & Hover Enhancements */
+    .img-shadow {
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+      border-radius: 12px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .img-shadow:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+    }
+
+    .btn-dark {
+      transition: all 0.3s ease;
+    }
+
+    .btn-dark:hover {
+      background-color: #222;
+      color: #fff;
+      transform: scale(1.02);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    }
+  </style>
+</head>
+<body>
+
+   <!-- Navbar start -->
+<nav class="navbar navbar-expand-lg navbar-light bg-info sticky-top">
+
+  <div class="container-fluid">
+    <div class="ali" style="height: 50px;">
+      <img src="images/12.webp" style="height: 50px;" alt="">
+    </div>
+    <a class="navbar-brand" href="01-index.html">iPhone</a>
+
+    <!-- Toggle button for mobile view -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+      aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Navbar links -->
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        
+        <li class="nav-item">
+          <a class="nav-link active text-danger" aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-dark" href="about.html">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-dark" href="service.html">Services</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-dark" href="contact us.html">Contact us</a>
+        </li>
+        
+        <!-- Dropdown menu -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-dark" href="#" id="navbarDropdown" role="button"
+            data-bs-toggle="dropdown" aria-expanded="false">
+            Products
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item" target="_blank" href="iphone card.html">iPhones</a></li>
+            <li><a class="dropdown-item" target="_blank" href="ipad.html">iPads</a></li>
+            <li><a class="dropdown-item" target="_blank" href="mac card.html">Mac Laptops</a></li>
+          </ul>
+        </li>
+      </ul>
+
+      <!-- Search form and icons -->
+      <form class="d-flex align-items-center flex-wrap gap-2">
+        <input class="form-control me-2" style="width:300px; max-width: 100%;" type="search" placeholder="Search"
+          aria-label="Search">
+        <button class="btn btn-outline-success" type="submit">Search</button>
+        <a href="sign.html">
+          <i class="fas fa-user fs-3 text-dark mx-2"></i>
+        </a>
+        <a href="checkout.html">
+          <i class="fas fa-shopping-cart fs-3 text-dark mx-2"></i>
+        </a>
+
+        <!-- Dark mode toggle -->
+        <button id="darkModeToggle" type="button" class="btn btn-outline-dark mx-2" title="Toggle Dark Mode">
+          <i class="fas fa-moon"></i>
+        </button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<!-- navbaar end -->
+
+  <!-- detail page -->
+  <div class="container my-5">
+    <div class="row g-4">
+      <!-- Left Side Image -->
+      <div class="col-md-6 text-center">
+        <img id="mainImage" src="images/n1.png" alt="iPhone" class="product-img img-fluid img-shadow">
+      </div>
+
+      <!-- Right Side Details -->
+      <div class="col-md-6">
+        <h2>iPhone 15 Pro Max</h2>
+        <h4 class="text-success">Rs. 450,000</h4>
+        <p class="text-muted">Tax Included</p>
+
+        <!-- Color Buttons -->
+        <div class="mb-3">
+          <span class="color-btn " onclick="changeColor('images/n10.jpg')" style="background-color:#0d6efd ; background: #e7f1ff; color: #0d6efd;">iPhone 10</span>
+
+          <span class="color-btn" onclick="changeColor('images/n11.jpg')"style="background-color:#0d6efd ; background: #e7f1ff; color: #0d6efd;">iPhone 11</span>
+
+          <span class="color-btn" onclick="changeColor('images/n12.jpg')"style="background-color:#0d6efd ; background: #e7f1ff; color: #0d6efd;">iPhone 12</span>
+
+          <span class="color-btn" onclick="changeColor('images/n13.jpg')"style="background-color:#0d6efd ; background: #e7f1ff; color: #0d6efd;">iPhone 13</span>
+        </div>
+
+
+
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- Rating -->
+        <div class="mb-2">
+          <i class="fas fa-star text-warning"></i>
+          <i class="fas fa-star text-warning"></i>
+          <i class="fas fa-star text-warning"></i>
+          <i class="fas fa-star text-warning"></i>
+          <i class="fas fa-star-half-alt text-warning"></i>
+          <span class="text-muted">(4.5/5)</span>
+        </div>
+
+        <!-- Offer & Save Price -->
+        <p><strong>Special Offer:</strong> Free delivery & AirPods</p>
+        <p class="save-price">You Save: Rs. 20,000</p>
+
+        <!-- Add to Cart -->
+        <button class="btn btn-dark btn-lg mt-3">
+          <i class="fas fa-shopping-cart"></i> Add to Cart
+        </button>
+      </div>
+    </div>
+
+    <!-- Related Products -->
+    <div class="mt-5">
+      <h4 class="mb-4">Related Products</h4>
+      <div class="row g-3">
+        <div class="col-6 col-md-3">
+          <img src="images/n13.jpg" class="related-img img-shadow" alt="iPhone 13" style="width: 200px;" />
+        </div>
+        <div class="col-6 col-md-3">
+          <img src="images/n13.jpg" class="related-img img-shadow" alt="iPhone 14"  style="width: 200px;" />
+        </div>
+        <div class="col-6 col-md-3">
+          <img src="images/n13.jpg" class="related-img img-shadow" alt="iPhone 15" style="width: 200px;" />
+        </div>
+        <div class="col-6 col-md-3">
+          <img src="images/n13.jpg" class="related-img img-shadow" alt="iPhone SE" style="width: 200px;" />
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- detail page end -->
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    function changeColor(imagePath) {
+      document.getElementById("mainImage").src = imagePath;
+    }
+  </script>
+</body>
+</html>

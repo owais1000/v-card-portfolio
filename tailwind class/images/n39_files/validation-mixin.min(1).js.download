@@ -1,0 +1,1 @@
+define(['jquery'],function($){"use strict";return function(){$.validator.addMethod('validate-digits-with-spaces',function(v){var phone=v.replace(/\s+/g,'');return $.mage.isEmptyNoTrim(v)||!/\D/.test(phone);},$.mage.__('Please enter numbers only in this field.'));}});

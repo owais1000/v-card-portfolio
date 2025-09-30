@@ -1,0 +1,547 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.main{
+    width: 100%;
+    height: auto;
+}
+nav{
+    width: 100%;
+    
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #eee;
+    position: sticky;
+    top: 0;
+    background-color: white; /* zarurat ke mutabiq color change kar sakte ho */
+    z-index: 1000; /* taake dusri cheezein upar na aayen */
+     
+
+}
+
+.logo{
+    width: 100px;
+    font-size: 40px;
+    margin-left: -80px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    color: #448ee4;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+#logo-img{
+    margin-left: 20px;
+    width: 60px;
+}
+#logo-text{
+    font-size: 30px;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.nav-links{
+    display: flex;
+    gap: 30px;
+    border: 3px solid #448ee4;
+    box-shadow: #448ee4 0px 0px 10px 0px inset;
+    border-radius: 40px;
+    padding: 15px;
+}
+.nav-links a{
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #000;
+    font-weight: 500;
+}
+
+.nav-links a:hover{
+    color: #448ee4;
+}
+.btn {
+    display: flex;
+    justify-content: center;
+    
+  }
+
+  .login-btn {
+    padding: 10px 30px;
+    font-size: 16px;
+    color: #448ee4;
+    background-color: transparent;
+    border: 3px solid #448ee4;
+    border-radius: 40px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 600;
+  }
+
+  .login-btn:hover {
+    box-shadow: #448ee4 0px 0px 10px 0px inset;
+    color: 448ee4;
+    
+  }
+
+
+.hero{
+    width: 100%;
+    height: auto;
+    display: flex;
+}
+.hero h1{
+    margin-top: 20px;
+    margin-left: 80px;
+    width: 500px;
+    font-size: 55px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+}
+.hero p{
+    margin-left: 80px;
+    width: 500px;
+    margin-top: 20px;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+}
+.hero img{
+    width: 550px;
+    margin-left: 120px;
+}
+.hero button{
+    margin-left: 80px;
+    padding: 10px 20px;
+    border: none;
+    margin-top: 30px;
+    border-radius: 30px;
+    background-color: #448ee4;
+    color: white;
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    cursor: pointer;
+}
+
+
+#h1{
+    font-size: 40px;
+    margin-top: 30px;
+    font-weight: 600;
+    color: #448ee4;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+#h14{
+    font-size: 40px;
+    margin-top: 30px;
+    font-weight: 600;
+    color: #448ee4;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+.features{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    align-items: center;
+    margin-top: 50px;
+}
+.feature{
+    width: 300px;
+    height: 340px;
+    padding: 10px 20px;
+    transition:0.2s ease-in;
+}
+.feature:hover{
+    box-shadow: #448ee4 0px 0px 10px 3px;
+}
+.feature img{
+    width: 250px;
+    transition: transform 0.3s ease;
+}
+.feature img:hover{
+    transform: scale(1.05); ;
+}
+
+.feature h2{
+    font-size: 18px;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    margin-top: 20px;
+}
+.feature p{
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    margin-top: 5px;
+}
+#h2{
+    font-size: 40px;
+    margin-top: 55px;
+    font-weight: 600;
+    color: #448ee4;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    
+}
+#p{
+    font-size: 19px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    text-align: center;
+    margin-top: 20px;
+}
+.hero-1{
+    width: 100%;
+    height: auto;
+    display: flex;
+    margin-top: 80px;
+}
+.hero-1 h1{
+    margin-top: 20px;
+    margin-left: 80px;
+    width: 500px;
+    font-size: 60px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+}
+.hero-1 p{
+    margin-left: 80px;
+    width: 500px;
+    margin-top: 20px;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+}
+.hero-image-1 img{
+    width: 500px;
+    margin-left: 120px;
+}
+.hero-1 button{
+    margin-left: 80px;
+    padding: 10px 20px;
+    border: none;
+    margin-top: 30px;
+    border-radius: 30px;
+    background-color: #448ee4;
+    color: white;
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    cursor: pointer;
+}
+
+.features-1{
+    width: 85%;
+    gap: 90px;
+    height: auto;
+    display: flex;
+    justify-content: space-around;
+    margin-left: 120px;
+    margin-top: 50px;
+    
+}
+.feature-2{
+    width: 300px;
+    height: 190px;
+    padding-left: 20px;
+    transition:0.2s ease-in;
+  
+}
+.feature-2:hover{
+    box-shadow: #448ee4 0px 0px 10px 3px;
+}
+
+.feature-2 img{
+    width: 250px;
+} 
+.feature-2 h2{
+    font-size: 18px;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    margin-top: 20px;
+}
+.feature-2 p{
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    margin-top: 5px;
+}
+#h11{
+    color: red;
+    font-size: 30px;
+}
+.hero-2{
+    width: 100%;
+    height: auto;
+    display: flex;
+    margin-top: 80px;
+    background-color: rgb(241, 240, 241);
+
+}
+.hero-2-content{
+    margin-top: 80px;
+}
+.hero-2 h3{
+    margin-top: 20px;
+    margin-left: 80px;
+    width: 500px;
+    font-size: 22px;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+}
+.hero-2 h2{
+    margin-left: 80px;
+    width: 500px;
+    margin-top: 20px;
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+}
+.hero-image-2 img{
+    width: 300px;
+    margin-left: 120px;
+}
+.hero-2 p{
+    margin-left: 80px;
+    width: 500px;
+    margin-top: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+}
+.hero-2 button {
+    margin-left: 80px;
+    padding: 10px 20px;
+    border: none;
+    margin-top: 30px;
+    border-radius: 30px;
+    background-color: #448ee4;
+    color: white;
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    cursor: pointer;
+}
+.hero-2 button a {
+    text-decoration: none;
+    color: white;
+}
+
+
+
+.accord h1{
+    font-size: 40px;
+    margin-top: 30px;
+    font-weight: 600;
+    color: #448ee4;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+.accordion{
+    margin-top: 50px;
+}
+.accordion-header button{
+    width: 100%;
+    text-align: left;
+    padding: 15px;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #448ee4;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border: none;
+}
+
+
+
+.main-div{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+
+}
+.footer-content{
+    width: 100%;
+    height: auto;
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: column;
+    background-color: #eee;
+    padding: 20px 0;
+    color: black;
+
+}
+.footer-content h1{
+    font-size: 40px;
+    margin-top: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    text-align: center;
+
+}
+.footer-content img{
+    width: 130px;
+    margin-bottom: 20px;
+    border: 2px solid #448ee4;
+    padding: 2px;
+    border-radius: 10px;
+
+}
+.footer-content h3{
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #448ee4;
+    text-align: center;
+
+}
+.footer-content h2{
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #3578b5;
+    text-align: center;
+    margin-top: -10px;
+
+}
+.footer-content p{
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    text-align: center;
+    margin-top: 10px;
+
+}
+.nav-link{
+    display: flex;
+    gap: 30px;
+    border: 3px solid #448ee4;
+    box-shadow: #448ee4 0px 0px 10px 0px inset;
+    border-radius: 40px;
+    padding: 20px;
+}
+.nav-link a{
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #000;
+    font-weight: 500;
+}
+
+
+
+.footer-2 {
+    background-color: #111;
+    color: #fff;
+    padding: 40px 20px 20px;
+  }
+
+  .footer-container-2 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: auto;
+    gap: 40px;
+  }
+
+  .footer-left {
+    flex: 1 1 300px;
+  }
+
+  .footer-left h2 {
+    font-size: 35px;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #5a1394;
+  }
+
+  .footer-left p {
+    font-size: 14px;
+    color: #ccc;
+    line-height: 1.6;
+    margin-top: 10px;
+  }
+
+  .footer-links-1 {
+    flex: 1 1 300px;
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+
+  .link-group-1 {
+    display: flex;
+    flex-direction: column;
+    min-width: 120px;
+    margin-top: 30px;
+    margin-left: 40px;
+  }
+
+  .link-group-1 a {
+    color: #bbb;
+    text-decoration: none;
+    margin: 6px 0;
+    font-size: 14px;
+    transition: color 0.3s ease;
+  }
+
+  .link-group-1 a:hover {
+    color: #6c1594;
+  }
+
+  .social-icons {
+    text-align: center;
+    margin-top: 30px;
+  }
+
+  .social-icons a {
+    color: #bbb;
+    margin: 0 10px;
+    font-size: 20px;
+    transition: color 0.3s ease;
+  }
+
+  .social-icons a:hover {
+    color: #6a12a5;
+  }
+
+  .footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 13px;
+    color: #777;
+  }
+
+  @media (max-width: 768px) {
+    .footer-container-1 {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .footer-links-1 {
+      width: 100%;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .link-group {
+      flex-direction: column;
+    }
+  }
+
+
+
+

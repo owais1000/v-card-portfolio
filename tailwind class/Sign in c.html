@@ -1,0 +1,240 @@
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Correct Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- favicon link  -->
+    <link rel="icon" type="images/fav" href="images/n2.png">
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+
+     <!-- Bootstrap & Font Awesome -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <!-- SweetAlert -->
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <title>Sign in</title>
+  </head>
+  <style>
+    .form-container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: calc(100vh - 80px);
+    }
+
+    .form-signin {
+      width: 100%;
+      max-width: 400px;
+      padding: 20px;
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .form-signin h1 {
+      color: #333;
+      font-weight: 600;
+    }
+
+    .form-control {
+      border-radius: 8px;
+      padding: 10px 12px;
+      border: 1px solid #ced4da;
+      transition: all 0.3s ease;
+    }
+
+    .form-control:focus {
+      border-color: #0d6efd;
+      box-shadow: 0 0 5px rgba(13, 110, 253, 0.4);
+    }
+
+    .btn-primary {
+      border-radius: 8px;
+      background-color: #0d6efd;
+      border: none;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn-primary:hover {
+      background-color: #0b5ed7;
+    }
+
+    .form-floating {
+      margin-bottom: 15px;
+    }
+    .main{
+      margin-left: 700px;
+      margin-top: 20px;
+    }
+
+    /* form image */
+    #div-img{
+      background-image: url("images/n37.jpg");
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+      height: 100vh;
+      
+    
+      overflow: hidden;
+      filter: brightness(0.8);
+      
+    }
+
+
+
+  </style>
+  <body class="bg-white text-black">
+
+   <!--Navbar start -->
+   <header class="text-blue-600 body-font sticky top-0 bg-[#0F172A] z-50">
+    <div class="container mx-auto flex flex-wrap p-2 flex-col md:flex-row items-center" style="height: 70px;">
+      <a class="flex title-font font-medium items-center text-red-600 mb-4 md:mb-0">
+        <div class="logo" style="margin-top: 8px;">
+          <img src="images/n2.png" width="50px" height="50px">
+        </div>
+        <span class="ml-3 text-xl text-[#FACC15]">HDcamera</span>
+      </a>
+      <nav class="md:ml-auto md:mr-auto flex flex-wrap items-center text-base justify-center" style="margin-top: -25px;">
+        <a href="index.html" class="mr-5 text-[#FACC15] relative hover:text-[#FACC15] after:content-[''] after:absolute after:left-0 after:-bottom-1 after:w-0 after:h-[2px] after:bg-[#FACC15] hover:after:w-full after:transition-all after:duration-300">Home</a>
+
+        <a href="about.html" class="mr-5 text-[#FACC15] relative hover:text-[#FACC15] after:content-[''] after:absolute after:left-0 after:-bottom-1 after:w-0 after:h-[2px] after:bg-[#FACC15] hover:after:w-full after:transition-all after:duration-300">About</a>
+
+        <a href="services.html" class="mr-5 text-[#FACC15] relative hover:text-[#FACC15] after:content-[''] after:absolute after:left-0 after:-bottom-1 after:w-0 after:h-[2px] after:bg-[#FACC15] hover:after:w-full after:transition-all after:duration-300">Services</a>
+
+        <a href="gallary.html" class="mr-5 text-[#FACC15] relative hover:text-[#FACC15] after:content-[''] after:absolute after:left-0 after:-bottom-1 after:w-0 after:h-[2px] after:bg-[#FACC15] hover:after:w-full after:transition-all after:duration-300">Product</a>
+
+        <a href="contact.html" class="mr-5 text-[#FACC15] relative hover:text-[#FACC15] after:content-[''] after:absolute after:left-0 after:-bottom-1 after:w-0 after:h-[2px] after:bg-[#FACC15] hover:after:w-full after:transition-all after:duration-300">Contact</a>
+
+      </nav>
+      
+      <div class="btn mx-8" style="margin-bottom: 25px;">
+        <input type="text" placeholder="Search" class="w-60 p-1" ro>
+        <button class="border border-[#FACD18] text-[#FACD18] px-4 p-1 rounded hover:bg-[#FACD18] hover:text-[#10182A] transition">
+          Search
+        </button>
+      </div>
+      <a href=""><i class='fa fa-user text-[#FACD18] cursor-pointer mb-4' style='font-size:36px'></i></a>
+      <a href="checkout page.html"><i class='fa fa-shopping-cart text-[#FACD18] mx-4 cursor-pointer mb-4' style='font-size:36px'></i></a>
+     
+    </div>
+  </header>
+  <!--Navbar End -->
+
+  <!-- SweetAlert -->
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+</head>
+
+<body>
+
+ 
+
+  <!-- Sign in form start -->
+   
+<div id="div-img">
+  <div class="main form-container">
+    <main class="form-signin text-center" >
+      <form id="signInForm">
+        <img class="mb-4" src="images/n2.png" alt="Logo" width="72" height="70" style="margin-left: 140px;">
+        <h1 class="h3 mb-3">Please Sign In</h1>
+
+        <div class="form-floating">
+          <input type="email" class="form-control" id="floatingInput" placeholder="name@example.com" required pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$" title="Enter a valid email address">
+          <label for="floatingInput">Email address</label>
+        </div>
+
+        <div class="form-floating">
+          <input type="password" class="form-control" id="floatingPassword" placeholder="Password" required pattern=".{6,}" title="Password must be at least 6 characters">
+          <label for="floatingPassword">Password</label>
+        </div>
+
+        <div class="checkbox mb-3">
+          <label><input type="checkbox" value="remember-me"> Remember me</label>
+        </div>
+
+        <button class="w-100 btn btn-lg bg-[#10182A] text-white hover:bg-[#FACD18]  type="submit">Sign in</button>
+        <p class="mt-4 mb-3 text-muted">© 2021–2025</p>
+      </form>
+    </main>
+  </div>
+</div>
+  <!-- Sign in form end -->
+
+    <!-- Footer Start -->
+    <footer class="text-gray-600 body-font bg-[#10182A]">
+        <div class="container px-5 py-16 mx-auto">
+          <div class="flex flex-wrap md:text-left  order-first gap-y-10">
+      
+            <!-- Logo & About -->
+            <div class="lg:w-1/4 md:w-1/2 w-full px-4">
+              <div class="flex items-center space-x-3 mb-4">
+                <img src="images/n2.png" alt="Logo" class="w-12 h-12 rounded-full shadow-lg hover:scale-110 transition duration-300">
+                <span class="text-xl font-semibold text-[#FACD18]">HDcamera</span>
+              </div>
+              <p class="text-sm text-gray-200">We capture the moments that matter. Explore creativity with cutting-edge technology and modern designs.</p>
+            </div>
+      
+            <!-- Quick Links -->
+            <div class="lg:w-1/4 md:w-1/2 w-full px-4">
+              <h2 class="title-font font-medium text-[#FACD18] tracking-widest text-sm mb-3">Quick Links</h2>
+              <nav class="list-none space-y-2">
+                <li><a href="index.html" class="text-gray-300 hover:text-[#FACD18] hover:transition">Home</a></li>
+                <li><a href="about.html" class="text-gray-300 hover:text-[#FACD18] hover:transition">About</a></li>
+                <li><a href="services.html" class="text-gray-300 hover:text-[#FACD18] hover:transition">Services</a></li>
+                <li><a href="gallary.html" class="text-gray-300 hover:text-[#FACD18] hover:transition">Gallery</a></li>
+                <li><a href="contact.html" class="text-gray-300 hover:text-[#FACD18] hover:transition">Contact</a></li>
+              </nav>
+            </div>
+      
+            <!-- Legal -->
+            <div class="lg:w-1/4 md:w-1/2 w-full px-4">
+              <h2 class="title-font font-medium text-[#FACD18] tracking-widest text-sm mb-3">Legal</h2>
+              <nav class="list-none space-y-2">
+                <li><a href="#" class="text-gray-300 hover:text-[#FACD18] hover:transition">Privacy Policy</a></li>
+                <li><a href="#" class="text-gray-300 hover:text-[#FACD18] hover:transition">Terms & Conditions</a></li>
+                <li><a href="#" class="text-gray-300 hover:text-[#FACD18] hover:transition">Cookie Policy</a></li>
+                <li><a href="#" class="text-gray-300 hover:text-[#FACD18] hover:transition">Disclaimer</a></li>
+              </nav>
+            </div>
+      
+            <!-- Newsletter -->
+            <div class="lg:w-1/4 md:w-1/2 w-full px-4">
+              <h2 class="title-font font-medium text-[#FACD18] tracking-widest text-sm mb-3">Newsletter</h2>
+              <p class="text-gray-400 text-sm mb-3">Stay updated with our latest offers and products.</p>
+              <form class="flex">
+                <input type="email" placeholder="Your Email" class="w-full bg-gray-100 rounded-l border border-gray-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none text-gray-700 py-2 px-3 text-sm transition duration-200 ease-in-out">
+                <button class="bg-[#FACD18] text-[#10182A] px-4 py-2 rounded-r hover:bg-[#edcf4f] transition">Subscribe</button>
+              </form>
+            </div>
+      
+          </div>
+        </div>
+      </footer>
+      <!-- footer end  -->
+    
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+
+  <!-- SweetAlert Script -->
+  <script>
+    document.getElementById("signInForm").addEventListener("submit", function(e) {
+      e.preventDefault(); // Prevent actual form submission
+
+      Swal.fire({
+        title: 'Signed In!',
+        text: 'You have successfully signed in.',
+        icon: 'success',
+        confirmButtonText: 'OK'
+      });
+    });
+  </script>
+
+</body>
+</html>
